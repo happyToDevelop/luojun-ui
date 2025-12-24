@@ -1,0 +1,33 @@
+{
+  "name": "luojun-ui",
+  "private": false,
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/luojun-ui.umd.js",
+  "module": "./dist/luojun-ui.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/luojun-ui.es.js",
+      "require": "./dist/luojun-ui.umd.js"
+    },
+    "./style.css": "./dist/luojun-ui.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.2.4"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  }
+}
