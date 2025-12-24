@@ -12,22 +12,32 @@
     },
     "./style.css": "./dist/luojun-ui.css"
   },
-  "files": [
-    "dist"
-  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.24"
+    "quill": "^2.0.3",
+    "vue": "^3.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.1",
+    "less": "^4.5.1",
     "vite": "^7.2.4"
   },
   "peerDependencies": {
     "vue": "^3.0.0"
-  }
+  },
+  "description": "myself use components",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/happyToDevelop/luojun-ui.git"
+  },
+  "keywords": [
+    "vue",
+    "components"
+  ],
+  "author": "luo jun",
+  "license": "MIT"
 }
